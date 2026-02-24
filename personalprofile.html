@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biodata Siti Fadila Siregar</title>
+<style>
+    /* Reset default browser styles */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Arial', sans-serif;
+    }
+
+    body {
+        display: flex;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+        background-color: #f5f5f5;
+    }
+
+    .card {
+        display: flex;
+        width: 800px;
+        height: 500px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        border-radius: 10px;
+        overflow: hidden;
+        background-color: #000; /* hitam untuk sisi kiri */
+    }
+
+    .card-left {
+        flex: 1;
+        padding: 40px;
+        background-color: #1b1b1b;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: relative;
+    }
+
+    .card-left h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+    }
+
+    .card-left p {
+        font-size: 16px;
+        margin-bottom: 30px;
+        line-height: 1.5;
+    }
+
+    .enroll-btn {
+        background-color: #e63946;
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        text-decoration: none;
+        width: 150px;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .contact {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .contact a {
+        color: #fff;
+        text-decoration: none;
+    }
+
+    .card-right {
+        flex: 1;
+            background: url('foto1.jpg') center/cover no-repeat;
+            filter: grayscale(80%); 
+
+    }
+</style>
+</head>
+<body>
+    <div class="card">
+        <div class="card-left">
+            <h1>Siti Fadila Siregar</h1>
+            <p>Siti Fadila Siregar is a Computer Science student who is passionate about Full Stack development, data analysis, and technology innovation.</p>
+            <a href="biodata.html" class="enroll-btn">Biodata</a>
+            <div class="contact">
+                <span>📞 +628 1260884155</span>
+                <span>🌐 @dilaavxb</span>
+                <span>✉ sitifadilasiregar3@gmail.com</span>
+            </div>
+        </div>
+        <div class="card-right"></div>
+    </div>
+</body>
+</html>
